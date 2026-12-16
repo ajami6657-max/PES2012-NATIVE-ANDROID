@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "season": "2026/27",
+  "dataStatus": "partially-confirmed",
+  "competitions": [
+    {
+      "id": "acl_elite",
+      "name": "AFC Champions League Elite",
+      "region": "Asia",
+      "format": {
+        "leagueStageTeams": 32,
+        "west": 16,
+        "east": 16,
+        "qualification": "top eight per region advance to round of 16"
+      },
+      "teams": [
+        {
+          "name": "Esteghlal FC",
+          "country": "IRN",
+          "status": "confirmed-league-stage"
+        },
+        {
+          "name": "Tractor FC",
+          "country": "IRN",
+          "status": "confirmed-league-stage"
+        }
+      ],
+      "notes": "Iranian clubs confirmed in the official AFC 2026/27 League Stage draw. Populate remaining clubs and fixtures from official AFC releases; do not infer missing qualifiers."
+    },
+    {
+      "id": "acl_two",
+      "name": "AFC Champions League Two",
+      "region": "Asia",
+      "format": {
+        "stage": "group"
+      },
+      "teams": [
+        {
+          "name": "Gol Gohar Sirjan SC",
+          "country": "IRN",
+          "status": "listed-entry"
+        }
+      ],
+      "notes": "AFC published 2026/27 entry line-ups; verify final group draw before fixture generation."
+    },
+    {
+      "id": "iran_pro_league",
+      "name": "Persian Gulf Pro League",
+      "country": "IRN",
+      "format": {
+        "type": "round-robin",
+        "points": {
+          "win": 3,
+          "draw": 1,
+          "loss": 0
+        }
+      },
+      "teams": [],
+      "notes": "2026/27 club list not yet populated. Add clubs only after official league registration/announcement; data model is ready."
+    },
+    {
+      "id": "hazfi_cup",
+      "name": "Hazfi Cup",
+      "country": "IRN",
+      "format": {
+        "type": "knockout"
+      },
+      "teams": [],
+      "notes": "Populate entrants and draw from official announcements."
+    }
+  ],
+  "contentPolicy": {
+    "logos": "Use original placeholders or user-provided licensed assets.",
+    "kits": "Use original fictional designs or assets the user has rights to use.",
+    "players": "Use original fictional player data or legally supplied data."
+  }
+}
